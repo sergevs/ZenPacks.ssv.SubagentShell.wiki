@@ -2,6 +2,6 @@ The [zenpack](http://wiki.zenoss.org/ZenPack:Subagent_Shell) provides components
 
 Overview of the component:
 ![Screenshot 1](wiki/images/zenoss_subagent_shell_1.png)
-.left[![Screenshot 2](wiki/images/zenoss_subagent_shell_2.png)]
+.right[![Screenshot 2](wiki/images/zenoss_subagent_shell_2.png)]
 
 
